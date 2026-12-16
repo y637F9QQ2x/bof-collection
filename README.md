@@ -8,6 +8,7 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | freeze-inject | Shellcode injection via NtCreateProcessStateChange atomic freeze with shared-section W^X delivery and handle-close auto-resume | [GitHub](https://github.com/y637F9QQ2x/freeze-inject) |
 | ghost-write | Section-backed file I/O exploiting the minifilter paging I/O blind spot for stealthy local file staging | [GitHub](https://github.com/y637F9QQ2x/ghost-write) |
 | nofilter-nfexec | WFP-based SYSTEM token acquisition and command execution | [GitHub](https://github.com/y637F9QQ2x/nofilter-nfexec) |
+| phantom-rename | Stealth file rename via undocumented NTFS information classes (FileLinkInformationEx, FileDispositionInformationEx, FileShortNameInformation) | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
 
 ## Build
 
