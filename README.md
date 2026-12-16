@@ -4,6 +4,7 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 
 | Name | Description | Source |
 |------|-------------|--------|
+| cfg-inject | Shellcode injection via ComponentFilter-gated process creation with shared-section delivery and cross-process CFG target registration | [GitHub](https://github.com/y637F9QQ2x/cfg-inject) |
 | nofilter-nfexec | WFP-based SYSTEM token acquisition and command execution | [GitHub](https://github.com/y637F9QQ2x/nofilter-nfexec) |
 
 ## Build
