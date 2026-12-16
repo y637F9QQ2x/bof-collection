@@ -4,7 +4,7 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 
 | Name | Description | Source |
 |------|-------------|--------|
-| NOFILTER-NFEXEC | WFP-based SYSTEM token acquisition and command execution | [nofilter-nfexec](https://github.com/y637F9QQ2x/nofilter-nfexec) |
+| nofilter-nfexec | WFP-based SYSTEM token acquisition and command execution | [GitHub](https://github.com/y637F9QQ2x/nofilter-nfexec) |
 
 ## Build
 
