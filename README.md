@@ -6,6 +6,7 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 |------|-------------|--------|
 | cfg-inject | Shellcode injection via ComponentFilter-gated process creation with shared-section delivery and cross-process CFG target registration | [GitHub](https://github.com/y637F9QQ2x/cfg-inject) |
 | freeze-inject | Shellcode injection via NtCreateProcessStateChange atomic freeze with shared-section W^X delivery and handle-close auto-resume | [GitHub](https://github.com/y637F9QQ2x/freeze-inject) |
+| ghost-delete | Multi-mode stealth file deletion exploiting divergent IRP generation across NT file disposition pathways | [GitHub](https://github.com/y637F9QQ2x/ghost-delete) |
 | ghost-write | Section-backed file I/O exploiting the minifilter paging I/O blind spot for stealthy local file staging | [GitHub](https://github.com/y637F9QQ2x/ghost-write) |
 | grow-pipe | Covert cross-process data transfer via SEC_RESERVE section commit propagation | [GitHub](https://github.com/y637F9QQ2x/grow-pipe) |
 | nofilter-nfexec | WFP-based SYSTEM token acquisition and command execution | [GitHub](https://github.com/y637F9QQ2x/nofilter-nfexec) |
