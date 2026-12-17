@@ -17,6 +17,7 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | phantom-rename | Stealth file rename via undocumented NTFS information classes (FileLinkInformationEx, FileDispositionInformationEx, FileShortNameInformation) | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
 | section-forge | Section-backed file copy exploiting NtExtendSection (MmExtendSection kernel path) for local file transfer without NtWriteFile | [GitHub](https://github.com/y637F9QQ2x/section-forge) |
 | stasis-inject | Process state-change freeze + shared-section shellcode injection with thread context hijack exploiting PsFreezeProcess kernel path divergence to eliminate per-thread ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/stasis-inject) |
+| token-twist | Manipulate undocumented Windows 11 token information classes (TokenHasTamperProtection / TokenAgentId) for local privilege/attribute alteration via NtSetInformationToken | [GitHub](https://github.com/y637F9QQ2x/token-twist) |
 | vad-swap | Atomic VAD placeholder injection for remote shellcode execution via MEM_REPLACE_PLACEHOLDER | [GitHub](https://github.com/y637F9QQ2x/vad-swap) |
 
 ## Build
