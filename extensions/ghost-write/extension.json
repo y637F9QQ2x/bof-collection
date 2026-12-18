@@ -1,0 +1,40 @@
+{
+    "name": "ghost-write",
+    "version": "1.0.0",
+    "command_name": "ghost-write",
+    "extension_author": "Kazuma Matsumoto",
+    "original_author": "Kazuma Matsumoto",
+    "repo_url": "https://github.com/y637F9QQ2x/ghost-write",
+    "help": "Section-backed file read/write that bypasses minifilter IRP_MJ_WRITE and IRP_MJ_READ monitoring.",
+    "long_help": "Replaces standard NtWriteFile/NtReadFile with file-backed section mappings. Write path: maps RW view, writes as memory operation, flushes via paging I/O. Read path: maps read-only view, reads via page faults with zero IRP_MJ_READ. Zero ETW-TI events (all operations are local).\n\nArguments:\n  mode  short  0 = read, 1 = write\n  path  string File path\n  data  file   Payload data (write mode only)\n\nUsage:\n  ghost-write 1 C:\\path\\output.bin /path/to/payload\n  ghost-write 0 C:\\path\\target.bin\n\nOutput:\n  Write: W <bytes_written>\n  Read: raw file data via callback, then R <file_size>\n\nx64 only.",
+    "entrypoint": "go",
+    "depends_on": "coff-loader",
+    "init": "",
+    "files": [
+        {
+            "os": "windows",
+            "arch": "amd64",
+            "path": "ghost_write.x64.o"
+        }
+    ],
+    "arguments": [
+        {
+            "name": "mode",
+            "desc": "0 = read, 1 = write",
+            "type": "short",
+            "optional": false
+        },
+        {
+            "name": "path",
+            "desc": "Target file path",
+            "type": "string",
+            "optional": false
+        },
+        {
+            "name": "data",
+            "desc": "Payload data (write mode only)",
+            "type": "file",
+            "optional": true
+        }
+    ]
+}

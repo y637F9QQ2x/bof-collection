@@ -29,6 +29,18 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | vad-swap | Atomic VAD placeholder injection for remote shellcode execution via MEM_REPLACE_PLACEHOLDER | [GitHub](https://github.com/y637F9QQ2x/vad-swap) |
 | wnf-shuttle | Covert inter-process file transfer via WNF temporary state names in kernel paged pool with zero ETW events | [GitHub](https://github.com/y637F9QQ2x/wnf-shuttle) |
 
+## Sliver Armory
+
+Each BOF includes a Sliver-compatible `extension.json` under `extensions/<name>/extension.json`.
+
+To load a BOF as a Sliver extension:
+
+```
+extensions install /path/to/extensions/<name>
+```
+
+Or install directly from each BOF's GitHub repository.
+
 ## Build
 
 All BOFs use MinGW-w64:

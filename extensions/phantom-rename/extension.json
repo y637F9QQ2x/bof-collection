@@ -1,0 +1,40 @@
+{
+    "name": "phantom-rename",
+    "version": "1.0.0",
+    "command_name": "phantom-rename",
+    "extension_author": "Kazuma Matsumoto",
+    "original_author": "Kazuma Matsumoto",
+    "repo_url": "https://github.com/y637F9QQ2x/phantom-rename",
+    "help": "Stealth file rename via undocumented NTFS information classes bypassing standard rename monitoring.",
+    "long_help": "Three rename modes exploiting distinct kernel dispatch paths that bypass FileRenameInformation (class 10) monitoring.\n\nArguments:\n  mode  short  Rename mode (0-2)\n  src   string Source file path (or file to modify for mode 2)\n  dst   string Destination path (or 8.3 short name for mode 2)\n\nModes:\n  0 - link_delete: FileLinkInformationEx + FileDispositionInformationEx. No FileRenameInformation IRP.\n  1 - posix_replace: FileRenameInformationEx with POSIX semantics. Orphans existing target handles.\n  2 - short_name: FileShortNameInformation (class 40). Separate kernel path, no Filter Manager cache invalidation.\n\nUsage:\n  phantom-rename 0 C:\\path\\file.txt C:\\path\\renamed.txt\n  phantom-rename 2 C:\\path\\longname.txt STNM~1.TXT\n\nZero ETW-TI events. Standard user. x64 only.",
+    "entrypoint": "go",
+    "depends_on": "coff-loader",
+    "init": "",
+    "files": [
+        {
+            "os": "windows",
+            "arch": "amd64",
+            "path": "phantom_rename.x64.o"
+        }
+    ],
+    "arguments": [
+        {
+            "name": "mode",
+            "desc": "Rename mode: 0=link_delete, 1=posix_replace, 2=short_name",
+            "type": "short",
+            "optional": false
+        },
+        {
+            "name": "src",
+            "desc": "Source file path",
+            "type": "string",
+            "optional": false
+        },
+        {
+            "name": "dst",
+            "desc": "Destination path or 8.3 short name",
+            "type": "string",
+            "optional": false
+        }
+    ]
+}

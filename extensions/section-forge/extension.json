@@ -1,0 +1,40 @@
+{
+    "name": "section-forge",
+    "version": "1.0.0",
+    "command_name": "section-forge",
+    "extension_author": "Kazuma Matsumoto",
+    "original_author": "Kazuma Matsumoto",
+    "repo_url": "https://github.com/y637F9QQ2x/section-forge",
+    "help": "Section-backed file copy via NtExtendSection for local file transfer without NtWriteFile.",
+    "long_help": "Copies files using section-backed memory mapping instead of NtWriteFile. Source is read via page faults (zero IRP_MJ_READ). Destination is written via section view flush (paging I/O attributed to System PID 4).\n\nArguments:\n  mode  short  Copy mode: 0 = extend (NtExtendSection), 1 = paging (MaximumSize auto-grow)\n  src   string Source file path\n  dst   string Destination file path\n\nUsage:\n  section-forge 0 C:\\source\\file.bin C:\\dest\\file.bin\n  section-forge 1 C:\\source\\file.bin C:\\dest\\file.bin\n\nZero ETW-TI events. Zero IRP_MJ_READ. Zero NtWriteFile to destination. x64 only.",
+    "entrypoint": "go",
+    "depends_on": "coff-loader",
+    "init": "",
+    "files": [
+        {
+            "os": "windows",
+            "arch": "amd64",
+            "path": "section_forge.x64.o"
+        }
+    ],
+    "arguments": [
+        {
+            "name": "mode",
+            "desc": "Copy mode: 0=extend (NtExtendSection), 1=paging (auto-grow)",
+            "type": "short",
+            "optional": false
+        },
+        {
+            "name": "src",
+            "desc": "Source file path",
+            "type": "string",
+            "optional": false
+        },
+        {
+            "name": "dst",
+            "desc": "Destination file path",
+            "type": "string",
+            "optional": false
+        }
+    ]
+}

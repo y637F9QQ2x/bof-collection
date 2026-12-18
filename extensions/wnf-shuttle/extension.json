@@ -1,0 +1,40 @@
+{
+  "name": "wnf-shuttle",
+  "version": "1.0.0",
+  "command_name": "wnf-shuttle",
+  "extension_author": "Kazuma Matsumoto",
+  "original_author": "Kazuma Matsumoto",
+  "repo_url": "https://github.com/y637F9QQ2x/wnf-shuttle",
+  "help": "Covert file transfer through WNF temporary state names in kernel paged pool.",
+  "long_help": "Transfer files between processes via Windows Notification Facility (WNF) temporary state names.\nThe channel exists entirely in kernel paged pool with zero filesystem, registry, or Object Manager artifacts.\nAll WNF Nt* syscalls lack ETW instrumentation, producing zero ETW events.\n\nModes:\n  0 (send)  - Stream file data through WNF lanes. Outputs 16-char hex control key.\n  1 (recv)  - Receive data using the control key from sender. Outputs raw file bytes.\n  2 (clean) - Delete all WNF states for error recovery. Outputs deleted count.\n\nUsage:\n  wnf-shuttle 0 /path/to/file        Send a file (outputs hex key)\n  wnf-shuttle 1 <hex_key>             Receive file using hex key\n  wnf-shuttle 2 <hex_key>             Cleanup WNF states\n\nArguments:\n  mode       (short)   0=send, 1=recv, 2=clean\n  file_data  (file)    File to transfer (send mode only, optional)\n  key        (string)  16-char hex control state name (recv/clean modes, optional)\n\nTransfer limit: 16 MiB. Uses 4 parallel data lanes with 4096-byte chunks.\nx64 only.",
+  "entrypoint": "go",
+  "depends_on": "coff-loader",
+  "init": "",
+  "files": [
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "wnf_shuttle.x64.o"
+    }
+  ],
+  "arguments": [
+    {
+      "name": "mode",
+      "desc": "Operation: 0=send, 1=recv, 2=clean",
+      "type": "short",
+      "optional": false
+    },
+    {
+      "name": "file_data",
+      "desc": "File to transfer (send mode 0)",
+      "type": "file",
+      "optional": true
+    },
+    {
+      "name": "key",
+      "desc": "16-char hex control state name (recv mode 1, clean mode 2)",
+      "type": "string",
+      "optional": true
+    }
+  ]
+}
