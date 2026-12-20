@@ -90,4 +90,8 @@ See the BOF's README for arguments and examples.
 
 ## License
 
-MIT
+All BOFs in this collection are released under the MIT License.
+
+Copyright (c) 2026 Kazuma Matsumoto
+
+See each repository's [LICENSE](https://github.com/y637F9QQ2x/ring-scatter/blob/main/LICENSE) file for the full text.
