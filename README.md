@@ -39,7 +39,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | phantom-load | Architecture-mismatch SEC_IMAGE code execution running x64 shellcode from MEM_IMAGE memory without VirtualProtect | [GitHub](https://github.com/y637F9QQ2x/phantom-load) |
 | phantom-reg | Transacted registry operations via undocumented RegistryTransaction kernel object for atomic isolated modifications invisible to non-transacted readers | [GitHub](https://github.com/y637F9QQ2x/phantom-reg) |
 | phantom-rename | Stealth file rename via undocumented NTFS information classes (FileLinkInformationEx, FileDispositionInformationEx, FileShortNameInformation) | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
-| pool-forge | Cross-process worker factory creation via WorkerProcessHandle with shared-section delivery | [GitHub](https://github.com/y637F9QQ2x/pool-forge) |
 | ring-scatter | IoRing V4 scatter-gather file write via IORING_OP_WRITE_GATHER kernel dispatch path with opaque handle registration | [GitHub](https://github.com/y637F9QQ2x/ring-scatter) |
 | ring-vanish | IoRing registered buffer MDL persistence through VA protection change for invisible memory staging | [GitHub](https://github.com/y637F9QQ2x/ring-vanish) |
 | section-forge | Section-backed file copy exploiting NtExtendSection (MmExtendSection kernel path) for local file transfer without NtWriteFile | [GitHub](https://github.com/y637F9QQ2x/section-forge) |
