@@ -8,7 +8,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | alpc-exec | ALPC section view chain for local code execution with zero ETW-TI events via file-backed MEM_MAPPED execution | [GitHub](https://github.com/y637F9QQ2x/alpc-exec) |
 | alpc-smuggle | ALPC handle attribute smuggling for cross-process data staging without WriteProcessMemory | [GitHub](https://github.com/y637F9QQ2x/alpc-smuggle) |
 | awe-stash | AWE physical-page staging for local file transfer with data hidden in unmapped locked physical page frames invisible to virtual memory queries and minidump capture | [GitHub](https://github.com/y637F9QQ2x/awe-stash) |
-| bno-cloak | TokenBnoIsolation prefix manipulation for namespace-cloaked object staging | [GitHub](https://github.com/y637F9QQ2x/bno-cloak) |
 | bulk-stage | PssNtCaptureVaSpaceBulk memory capture without ReadProcessMemory ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/bulk-stage) |
 | cfg-inject | Shellcode injection via ComponentFilter-gated process creation with shared-section delivery and cross-process CFG target registration | [GitHub](https://github.com/y637F9QQ2x/cfg-inject) |
 | clfs-stash | CLFS-based covert data staging where container disk I/O is attributed to clfs.sys kernel driver context | [GitHub](https://github.com/y637F9QQ2x/clfs-stash) |
@@ -40,14 +39,12 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | phantom-reg | Transacted registry operations via undocumented RegistryTransaction kernel object for atomic isolated modifications invisible to non-transacted readers | [GitHub](https://github.com/y637F9QQ2x/phantom-reg) |
 | phantom-rename | Stealth file rename via undocumented NTFS information classes (FileLinkInformationEx, FileDispositionInformationEx, FileShortNameInformation) | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
 | ring-scatter | IoRing V4 scatter-gather file write via IORING_OP_WRITE_GATHER kernel dispatch path with opaque handle registration | [GitHub](https://github.com/y637F9QQ2x/ring-scatter) |
-| ring-vanish | IoRing registered buffer MDL persistence through VA protection change for invisible memory staging | [GitHub](https://github.com/y637F9QQ2x/ring-vanish) |
 | section-forge | Section-backed file copy exploiting NtExtendSection (MmExtendSection kernel path) for local file transfer without NtWriteFile | [GitHub](https://github.com/y637F9QQ2x/section-forge) |
 | session-signal | Cross-session signaling via named section objects for file-less data transfer | [GitHub](https://github.com/y637F9QQ2x/session-signal) |
 | shadow-stage | Cross-session shadow directory and global section-based data staging without filesystem I/O | [GitHub](https://github.com/y637F9QQ2x/shadow-stage) |
 | signstomp | Authenticode signature table modification for signed-binary manipulation | [GitHub](https://github.com/y637F9QQ2x/signstomp) |
 | silo-stash | Application silo Object Manager namespace file staging via undocumented Server Silo job promotion and thread container attachment breaking EDR process correlation | [GitHub](https://github.com/y637F9QQ2x/silo-stash) |
 | sk-stash | Registry security key (Sk) block steganographic data staging in hive security descriptor cells | [GitHub](https://github.com/y637F9QQ2x/sk-stash) |
-| snap-exec | Code execution via PSS VA clone process displacing all ETW-TI events to ephemeral clone PID | [GitHub](https://github.com/y637F9QQ2x/snap-exec) |
 | stasis-inject | Process state-change freeze + shared-section shellcode injection with thread context hijack exploiting PsFreezeProcess kernel path divergence to eliminate per-thread ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/stasis-inject) |
 | thread-state-warp | Per-thread ThreadStateChange freeze with context modification for execution without SetContextThread ETW-TI | [GitHub](https://github.com/y637F9QQ2x/thread-state-warp) |
 | timer-ghost | Local shellcode execution via Timer2-to-IOCP ring-0 delivery with zero thread creation and minimal ETW-TI footprint | [GitHub](https://github.com/y637F9QQ2x/timer-ghost) |
