@@ -4,9 +4,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 
 | Name | Description | Source |
 |------|-------------|--------|
-| alpc-drop | Local file read/write via anonymous ALPC port section view mapping with zero IRP_MJ_READ/IRP_MJ_WRITE and zero ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/alpc-drop) |
-| alpc-exec | ALPC section view chain for local code execution with zero ETW-TI events via file-backed MEM_MAPPED execution | [GitHub](https://github.com/y637F9QQ2x/alpc-exec) |
-| alpc-smuggle | ALPC handle attribute smuggling for cross-process data staging without WriteProcessMemory | [GitHub](https://github.com/y637F9QQ2x/alpc-smuggle) |
 | awe-stash | AWE physical-page staging for local file transfer with data hidden in unmapped locked physical page frames invisible to virtual memory queries and minidump capture | [GitHub](https://github.com/y637F9QQ2x/awe-stash) |
 | bulk-stage | PssNtCaptureVaSpaceBulk memory capture without ReadProcessMemory ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/bulk-stage) |
 | cfg-inject | Shellcode injection via ComponentFilter-gated process creation with shared-section delivery and cross-process CFG target registration | [GitHub](https://github.com/y637F9QQ2x/cfg-inject) |
@@ -31,9 +28,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | layered-stash | Layered filter communication port for privileged data staging via minifilter message channel | [GitHub](https://github.com/y637F9QQ2x/layered-stash) |
 | namespace-shuttle | Object Manager namespace bridging for cross-session data transfer via symbolic link and global section | [GitHub](https://github.com/y637F9QQ2x/namespace-shuttle) |
 | nofilter-nfexec | WFP-based SYSTEM token acquisition and command execution | [GitHub](https://github.com/y637F9QQ2x/nofilter-nfexec) |
-| partition-inject | Job-partition-bound allocation for partition-isolated code execution via undocumented JobObjectMemoryPartitionInformation | [GitHub](https://github.com/y637F9QQ2x/partition-inject) |
-| partition-signal | Memory partition-based cross-process signaling channel via partition handle manipulation | [GitHub](https://github.com/y637F9QQ2x/partition-signal) |
-| partition-stage | Memory partition allocation for physically isolated data staging invisible to partition-unaware scanners | [GitHub](https://github.com/y637F9QQ2x/partition-stage) |
 | phantom-ea | NTFS Extended Attribute staging via NtCreateFile EaBuffer parameter bypassing IRP_MJ_SET_EA with optional USN journal forensic tagging | [GitHub](https://github.com/y637F9QQ2x/phantom-ea) |
 | phantom-load | Architecture-mismatch SEC_IMAGE code execution running x64 shellcode from MEM_IMAGE memory without VirtualProtect | [GitHub](https://github.com/y637F9QQ2x/phantom-load) |
 | phantom-reg | Transacted registry operations via undocumented RegistryTransaction kernel object for atomic isolated modifications invisible to non-transacted readers | [GitHub](https://github.com/y637F9QQ2x/phantom-reg) |
@@ -43,7 +37,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | session-signal | Cross-session signaling via named section objects for file-less data transfer | [GitHub](https://github.com/y637F9QQ2x/session-signal) |
 | shadow-stage | Cross-session shadow directory and global section-based data staging without filesystem I/O | [GitHub](https://github.com/y637F9QQ2x/shadow-stage) |
 | signstomp | Authenticode signature table modification for signed-binary manipulation | [GitHub](https://github.com/y637F9QQ2x/signstomp) |
-| silo-stash | Application silo Object Manager namespace file staging via undocumented Server Silo job promotion and thread container attachment breaking EDR process correlation | [GitHub](https://github.com/y637F9QQ2x/silo-stash) |
 | sk-stash | Registry security key (Sk) block steganographic data staging in hive security descriptor cells | [GitHub](https://github.com/y637F9QQ2x/sk-stash) |
 | stasis-inject | Process state-change freeze + shared-section shellcode injection with thread context hijack exploiting PsFreezeProcess kernel path divergence to eliminate per-thread ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/stasis-inject) |
 | thread-state-warp | Per-thread ThreadStateChange freeze with context modification for execution without SetContextThread ETW-TI | [GitHub](https://github.com/y637F9QQ2x/thread-state-warp) |
