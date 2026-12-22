@@ -23,7 +23,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | hive-drop | Process-private application hive staging for local file transfer with System-attributed I/O via NtLoadKeyEx/NtFlushKey | [GitHub](https://github.com/y637F9QQ2x/hive-drop) |
 | hotpatch-exec | Kernel-mediated hot-patch application for cross-process code modification without PAGE_EXECUTE_READWRITE | [GitHub](https://github.com/y637F9QQ2x/hotpatch-exec) |
 | hotpatch-section-stage | Hot-patch section metadata as data staging surface exploiting kernel hot-patch infrastructure | [GitHub](https://github.com/y637F9QQ2x/hotpatch-section-stage) |
-| ktm-prop | KTM transaction propagation buffer as covert data channel via NtPropagationComplete | [GitHub](https://github.com/y637F9QQ2x/ktm-prop) |
 | ktm-vault | KTM transaction properties as volatile data vault via undocumented TransactionPropertiesInformation | [GitHub](https://github.com/y637F9QQ2x/ktm-vault) |
 | layered-stash | Layered filter communication port for privileged data staging via minifilter message channel | [GitHub](https://github.com/y637F9QQ2x/layered-stash) |
 | namespace-shuttle | Object Manager namespace bridging for cross-session data transfer via symbolic link and global section | [GitHub](https://github.com/y637F9QQ2x/namespace-shuttle) |
