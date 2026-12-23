@@ -13,7 +13,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | dbg-handle-launder | Debug object handle laundering converting PROCESS_SUSPEND_RESUME to ALL_ACCESS bypassing ObRegisterCallbacks | [GitHub](https://github.com/y637F9QQ2x/dbg-handle-launder) |
 | deferred-wake | Deferred wake via WNF and completion packet chain for callback-driven execution | [GitHub](https://github.com/y637F9QQ2x/deferred-wake) |
 | eh-pivot | Cross-process EH Continuation Target registration for shellcode execution via CET exception-handler validation | [GitHub](https://github.com/y637F9QQ2x/eh-pivot) |
-| factory-drain | Worker factory drain redirecting existing thread pool callbacks for code execution without thread creation | [GitHub](https://github.com/y637F9QQ2x/factory-drain) |
 | freeze-inject | Shellcode injection via NtCreateProcessStateChange atomic freeze with shared-section W^X delivery and handle-close auto-resume | [GitHub](https://github.com/y637F9QQ2x/freeze-inject) |
 | ghost-delete | Multi-mode stealth file deletion exploiting divergent IRP generation across NT file disposition pathways | [GitHub](https://github.com/y637F9QQ2x/ghost-delete) |
 | ghost-load | Thread pool deferred DLL execution with automatic post-callback unload via TpCallbackUnloadDllOnCompletion | [GitHub](https://github.com/y637F9QQ2x/ghost-load) |
@@ -23,7 +22,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | hotpatch-exec | Kernel-mediated hot-patch application for cross-process code modification without PAGE_EXECUTE_READWRITE | [GitHub](https://github.com/y637F9QQ2x/hotpatch-exec) |
 | hotpatch-section-stage | Hot-patch section metadata as data staging surface exploiting kernel hot-patch infrastructure | [GitHub](https://github.com/y637F9QQ2x/hotpatch-section-stage) |
 | ktm-vault | KTM transaction properties as volatile data vault via undocumented TransactionPropertiesInformation | [GitHub](https://github.com/y637F9QQ2x/ktm-vault) |
-| layered-stash | Layered filter communication port for privileged data staging via minifilter message channel | [GitHub](https://github.com/y637F9QQ2x/layered-stash) |
 | namespace-shuttle | Object Manager namespace bridging for cross-session data transfer via symbolic link and global section | [GitHub](https://github.com/y637F9QQ2x/namespace-shuttle) |
 | nofilter-nfexec | WFP-based SYSTEM token acquisition and command execution | [GitHub](https://github.com/y637F9QQ2x/nofilter-nfexec) |
 | phantom-ea | NTFS Extended Attribute staging via NtCreateFile EaBuffer parameter bypassing IRP_MJ_SET_EA with optional USN journal forensic tagging | [GitHub](https://github.com/y637F9QQ2x/phantom-ea) |
@@ -35,7 +33,6 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | session-signal | Cross-session signaling via named section objects for file-less data transfer | [GitHub](https://github.com/y637F9QQ2x/session-signal) |
 | shadow-stage | Cross-session shadow directory and global section-based data staging without filesystem I/O | [GitHub](https://github.com/y637F9QQ2x/shadow-stage) |
 | signstomp | Authenticode signature table modification for signed-binary manipulation | [GitHub](https://github.com/y637F9QQ2x/signstomp) |
-| sk-stash | Registry security key (Sk) block steganographic data staging in hive security descriptor cells | [GitHub](https://github.com/y637F9QQ2x/sk-stash) |
 | stasis-inject | Process state-change freeze + shared-section shellcode injection with thread context hijack exploiting PsFreezeProcess kernel path divergence to eliminate per-thread ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/stasis-inject) |
 | thread-state-warp | Per-thread ThreadStateChange freeze with context modification for execution without SetContextThread ETW-TI | [GitHub](https://github.com/y637F9QQ2x/thread-state-warp) |
 | timer-ghost | Local shellcode execution via Timer2-to-IOCP ring-0 delivery with zero thread creation and minimal ETW-TI footprint | [GitHub](https://github.com/y637F9QQ2x/timer-ghost) |
