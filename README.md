@@ -4,41 +4,41 @@
 
 | Name | Description | Source |
 |------|-------------|--------|
-| awe-stash | AWE physical-page staging for local file transfer with data hidden in unmapped locked physical page frames invisible to virtual memory queries and minidump capture | [GitHub](https://github.com/y637F9QQ2x/awe-stash) |
-| bulk-stage | PssNtCaptureVaSpaceBulk memory capture without ReadProcessMemory ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/bulk-stage) |
-| cfg-inject | Shellcode injection into a suspended child created with process attribute 29 (PROC_THREAD_ATTRIBUTE_TRUSTED_APP), shared-section delivery, APC trigger and cross-process CFG target registration | [GitHub](https://github.com/y637F9QQ2x/cfg-inject) |
-| clfs-stash | CLFS-based data staging where container disk I/O is attributed to clfs.sys kernel driver context | [GitHub](https://github.com/y637F9QQ2x/clfs-stash) |
-| context-warp | Cross-process shellcode execution via APC CONTEXT.Rip redirect through NtQueueApcThreadEx2 / NtContinueEx | [GitHub](https://github.com/y637F9QQ2x/context-warp) |
+| awe-stash | AWE physical-page staging with data hidden in unmapped locked physical page frames | [GitHub](https://github.com/y637F9QQ2x/awe-stash) |
+| bulk-stage | PssNtCaptureVaSpaceBulk memory capture without ReadProcessMemory | [GitHub](https://github.com/y637F9QQ2x/bulk-stage) |
+| cfg-inject | ComponentFilter-gated process creation with shared-section delivery and cross-process CFG target registration | [GitHub](https://github.com/y637F9QQ2x/cfg-inject) |
+| clfs-stash | CLFS-based covert data staging where disk I/O is attributed to clfs.sys kernel driver context | [GitHub](https://github.com/y637F9QQ2x/clfs-stash) |
+| context-warp | Cross-process execution via APC CONTEXT.Rip redirect through NtQueueApcThreadEx2 | [GitHub](https://github.com/y637F9QQ2x/context-warp) |
 | dbg-event-read | Debug event-based cross-process memory read without NtReadVirtualMemory | [GitHub](https://github.com/y637F9QQ2x/dbg-event-read) |
-| dbg-handle-launder | Debug-subsystem handle laundering that upgrades a PROCESS_SUSPEND_RESUME handle to an injection-capable mask (0x12367b, not full PROCESS_ALL_ACCESS); the handle still reaches ObRegisterCallbacks callbacks | [GitHub](https://github.com/y637F9QQ2x/dbg-handle-launder) |
-| deferred-wake | Local shellcode execution through the Worker Factory thread-pool path, which creates a thread without the user-mode NtCreateThreadEx stub | [GitHub](https://github.com/y637F9QQ2x/deferred-wake) |
-| eh-pivot | Cross-process EH Continuation Target registration for shellcode execution via CET exception-handler validation | [GitHub](https://github.com/y637F9QQ2x/eh-pivot) |
-| freeze-inject | Shellcode injection via NtCreateProcessStateChange atomic freeze with shared-section W^X delivery and handle-close auto-resume | [GitHub](https://github.com/y637F9QQ2x/freeze-inject) |
-| ghost-delete | Multi-mode file deletion exploiting divergent IRP generation across NT file disposition pathways | [GitHub](https://github.com/y637F9QQ2x/ghost-delete) |
-| ghost-load | Thread pool deferred DLL execution with automatic post-callback unload via TpCallbackUnloadDllOnCompletion | [GitHub](https://github.com/y637F9QQ2x/ghost-load) |
-| ghost-write | Section-backed file I/O exploiting the minifilter paging I/O blind spot for local file staging | [GitHub](https://github.com/y637F9QQ2x/ghost-write) |
-| grow-pipe | Cross-process data transfer via SEC_RESERVE section commit propagation | [GitHub](https://github.com/y637F9QQ2x/grow-pipe) |
-| hive-drop | Process-private application hive staging for local file transfer; the flush writes run in the kernel with the thread attached to the Registry process, via NtLoadKeyEx/NtFlushKey | [GitHub](https://github.com/y637F9QQ2x/hive-drop) |
-| hotpatch-exec | Kernel hot-patch code modification via NtManageHotPatch (ring-0 prologue rewrite, no NtProtectVirtualMemory); the patch applies only to the calling process | [GitHub](https://github.com/y637F9QQ2x/hotpatch-exec) |
-| hotpatch-section-stage | Hot-patch section metadata as data staging surface exploiting kernel hot-patch infrastructure | [GitHub](https://github.com/y637F9QQ2x/hotpatch-section-stage) |
-| ktm-vault | KTM transaction properties as volatile data vault via undocumented TransactionPropertiesInformation | [GitHub](https://github.com/y637F9QQ2x/ktm-vault) |
-| namespace-shuttle | Object Manager namespace bridging for cross-session data transfer via symbolic link and global section | [GitHub](https://github.com/y637F9QQ2x/namespace-shuttle) |
+| dbg-handle-launder | Debug object handle laundering for access mask escalation | [GitHub](https://github.com/y637F9QQ2x/dbg-handle-launder) |
+| deferred-wake | Worker Factory thread creation chain for local code execution with zero ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/deferred-wake) |
+| eh-pivot | Cross-process EH Continuation Target registration for CET-compatible code execution | [GitHub](https://github.com/y637F9QQ2x/eh-pivot) |
+| freeze-inject | NtCreateProcessStateChange atomic freeze with shared-section W^X delivery and handle-close auto-resume | [GitHub](https://github.com/y637F9QQ2x/freeze-inject) |
+| ghost-delete | Multi-mode file deletion via divergent IRP generation across NT file disposition pathways | [GitHub](https://github.com/y637F9QQ2x/ghost-delete) |
+| ghost-load | Thread pool deferred DLL execution with automatic post-callback unload | [GitHub](https://github.com/y637F9QQ2x/ghost-load) |
+| ghost-write | Section-backed file I/O via paging I/O for local file staging with zero minifilter IRP_MJ_WRITE events | [GitHub](https://github.com/y637F9QQ2x/ghost-write) |
+| grow-pipe | Cross-process data transfer via shared pagefile-backed section view mapping | [GitHub](https://github.com/y637F9QQ2x/grow-pipe) |
+| hive-drop | Process-private application hive staging with Registry-process-attributed flush via NtLoadKeyEx | [GitHub](https://github.com/y637F9QQ2x/hive-drop) |
+| hotpatch-exec | Kernel-mediated hot-patch application for cross-process code modification | [GitHub](https://github.com/y637F9QQ2x/hotpatch-exec) |
+| hotpatch-section-stage | Hot-patch section metadata as data staging surface | [GitHub](https://github.com/y637F9QQ2x/hotpatch-section-stage) |
+| ktm-vault | KTM transaction properties as volatile data vault | [GitHub](https://github.com/y637F9QQ2x/ktm-vault) |
+| namespace-shuttle | Object Manager namespace bridging for cross-session data transfer | [GitHub](https://github.com/y637F9QQ2x/namespace-shuttle) |
 | nofilter-nfexec | WFP-based SYSTEM token acquisition and command execution | [GitHub](https://github.com/y637F9QQ2x/nofilter-nfexec) |
-| phantom-ea | NTFS Extended Attribute staging via NtCreateFile EaBuffer parameter bypassing IRP_MJ_SET_EA with optional USN journal forensic tagging | [GitHub](https://github.com/y637F9QQ2x/phantom-ea) |
-| phantom-load | Architecture-mismatch SEC_IMAGE code execution running x64 shellcode from MEM_IMAGE memory without VirtualProtect | [GitHub](https://github.com/y637F9QQ2x/phantom-load) |
-| phantom-reg | Transacted registry operations via undocumented RegistryTransaction kernel object for atomic isolated modifications invisible to non-transacted readers | [GitHub](https://github.com/y637F9QQ2x/phantom-reg) |
-| phantom-rename | File rename via undocumented NTFS information classes (FileLinkInformationEx, FileDispositionInformationEx, FileShortNameInformation) | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
-| ring-scatter | IoRing V4 scatter-gather file write via IORING_OP_WRITE_GATHER kernel dispatch path with opaque handle registration | [GitHub](https://github.com/y637F9QQ2x/ring-scatter) |
-| section-forge | Section-backed file copy exploiting NtExtendSection (MmExtendSection kernel path) for local file transfer without NtWriteFile | [GitHub](https://github.com/y637F9QQ2x/section-forge) |
-| shadow-stage | Cross-session shadow directory and global section-based data staging without filesystem I/O | [GitHub](https://github.com/y637F9QQ2x/shadow-stage) |
-| signstomp | Signing-level-guided module stomping: picks the target module by the Code Integrity signing level the kernel cached, maps the payload with strict W^X | [GitHub](https://github.com/y637F9QQ2x/signstomp) |
-| stasis-inject | Process state-change freeze plus shared-section shellcode injection with thread-context hijack; under suspend/resume logging the freeze writes a process-level ETW-TI freeze event in place of the suspend event | [GitHub](https://github.com/y637F9QQ2x/stasis-inject) |
-| thread-state-warp | Per-thread ThreadStateChange freeze with context modification for execution without SetContextThread ETW-TI | [GitHub](https://github.com/y637F9QQ2x/thread-state-warp) |
-| timer-ghost | Local shellcode execution via Timer2-to-IOCP ring-0 delivery with zero thread creation and minimal ETW-TI footprint | [GitHub](https://github.com/y637F9QQ2x/timer-ghost) |
-| txf-stash | TxF (Transactional NTFS) data staging with atomic write, zero-artifact ghost mode, and isolated read via KTM transactions | [GitHub](https://github.com/y637F9QQ2x/txf-stash) |
-| vad-swap | Atomic VAD placeholder injection for remote shellcode execution via MEM_REPLACE_PLACEHOLDER | [GitHub](https://github.com/y637F9QQ2x/vad-swap) |
-| wnf-shuttle | Inter-process file transfer via WNF temporary state names in kernel paged pool, with no WNF-specific and no ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/wnf-shuttle) |
-| ws-cloak | Working set cloaking for local shellcode execution via undocumented NtSetInformationVirtualMemory info classes with standby-list evasion and dirty-state tamper detection | [GitHub](https://github.com/y637F9QQ2x/ws-cloak) |
+| phantom-ea | NTFS Extended Attribute staging via NtCreateFile EaBuffer with USN journal tagging | [GitHub](https://github.com/y637F9QQ2x/phantom-ea) |
+| phantom-load | Architecture-mismatch SEC_IMAGE code execution running x64 shellcode from MEM_IMAGE memory | [GitHub](https://github.com/y637F9QQ2x/phantom-load) |
+| phantom-reg | Transacted registry operations via undocumented RegistryTransaction kernel object | [GitHub](https://github.com/y637F9QQ2x/phantom-reg) |
+| phantom-rename | File rename via undocumented NTFS information classes that avoid FileRenameInformation IRPs | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
+| ring-scatter | IoRing V4 scatter-gather file write via IORING_OP_WRITE_GATHER kernel dispatch path | [GitHub](https://github.com/y637F9QQ2x/ring-scatter) |
+| section-forge | Section-backed file copy exploiting NtExtendSection for transfer without NtWriteFile | [GitHub](https://github.com/y637F9QQ2x/section-forge) |
+| shadow-stage | Cross-session shadow directory section-based data staging without filesystem I/O | [GitHub](https://github.com/y637F9QQ2x/shadow-stage) |
+| signstomp | Signing-level-guided module stomping for remote shellcode placement | [GitHub](https://github.com/y637F9QQ2x/signstomp) |
+| stasis-inject | Process state-change freeze with shared-section delivery exploiting PsFreezeProcess kernel path | [GitHub](https://github.com/y637F9QQ2x/stasis-inject) |
+| thread-state-warp | Per-thread ThreadStateChange freeze with context modification | [GitHub](https://github.com/y637F9QQ2x/thread-state-warp) |
+| timer-ghost | Local execution via Timer2-to-IOCP ring-0 delivery with zero thread creation | [GitHub](https://github.com/y637F9QQ2x/timer-ghost) |
+| txf-stash | TxF-based data staging with atomic write and isolated read via KTM transactions | [GitHub](https://github.com/y637F9QQ2x/txf-stash) |
+| vad-swap | Atomic VAD placeholder remote execution via MEM_REPLACE_PLACEHOLDER | [GitHub](https://github.com/y637F9QQ2x/vad-swap) |
+| wnf-shuttle | Inter-process file transfer via WNF temporary state names with zero ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/wnf-shuttle) |
+| ws-cloak | Working set cloaking for local execution via undocumented NtSetInformationVirtualMemory info classes | [GitHub](https://github.com/y637F9QQ2x/ws-cloak) |
 
 ## Sliver Armory
 
