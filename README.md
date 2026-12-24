@@ -1,23 +1,23 @@
 # BOF Collection
 
-Beacon Object Files (BOFs) for authorized red-team engagements.
+35 Beacon Object Files (BOFs) for authorized red-team engagements, covering file transfer, program execution, and lateral movement.
 
 | Name | Description | Source |
 |------|-------------|--------|
 | awe-stash | AWE physical-page staging for local file transfer with data hidden in unmapped locked physical page frames invisible to virtual memory queries and minidump capture | [GitHub](https://github.com/y637F9QQ2x/awe-stash) |
 | bulk-stage | PssNtCaptureVaSpaceBulk memory capture without ReadProcessMemory ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/bulk-stage) |
 | cfg-inject | Shellcode injection into a suspended child created with process attribute 29 (PROC_THREAD_ATTRIBUTE_TRUSTED_APP), shared-section delivery, APC trigger and cross-process CFG target registration | [GitHub](https://github.com/y637F9QQ2x/cfg-inject) |
-| clfs-stash | CLFS-based covert data staging where container disk I/O is attributed to clfs.sys kernel driver context | [GitHub](https://github.com/y637F9QQ2x/clfs-stash) |
+| clfs-stash | CLFS-based data staging where container disk I/O is attributed to clfs.sys kernel driver context | [GitHub](https://github.com/y637F9QQ2x/clfs-stash) |
 | context-warp | Cross-process shellcode execution via APC CONTEXT.Rip redirect through NtQueueApcThreadEx2 / NtContinueEx | [GitHub](https://github.com/y637F9QQ2x/context-warp) |
 | dbg-event-read | Debug event-based cross-process memory read without NtReadVirtualMemory | [GitHub](https://github.com/y637F9QQ2x/dbg-event-read) |
 | dbg-handle-launder | Debug-subsystem handle laundering that upgrades a PROCESS_SUSPEND_RESUME handle to an injection-capable mask (0x12367b, not full PROCESS_ALL_ACCESS); the handle still reaches ObRegisterCallbacks callbacks | [GitHub](https://github.com/y637F9QQ2x/dbg-handle-launder) |
 | deferred-wake | Local shellcode execution through the Worker Factory thread-pool path, which creates a thread without the user-mode NtCreateThreadEx stub | [GitHub](https://github.com/y637F9QQ2x/deferred-wake) |
 | eh-pivot | Cross-process EH Continuation Target registration for shellcode execution via CET exception-handler validation | [GitHub](https://github.com/y637F9QQ2x/eh-pivot) |
 | freeze-inject | Shellcode injection via NtCreateProcessStateChange atomic freeze with shared-section W^X delivery and handle-close auto-resume | [GitHub](https://github.com/y637F9QQ2x/freeze-inject) |
-| ghost-delete | Multi-mode stealth file deletion exploiting divergent IRP generation across NT file disposition pathways | [GitHub](https://github.com/y637F9QQ2x/ghost-delete) |
+| ghost-delete | Multi-mode file deletion exploiting divergent IRP generation across NT file disposition pathways | [GitHub](https://github.com/y637F9QQ2x/ghost-delete) |
 | ghost-load | Thread pool deferred DLL execution with automatic post-callback unload via TpCallbackUnloadDllOnCompletion | [GitHub](https://github.com/y637F9QQ2x/ghost-load) |
-| ghost-write | Section-backed file I/O exploiting the minifilter paging I/O blind spot for stealthy local file staging | [GitHub](https://github.com/y637F9QQ2x/ghost-write) |
-| grow-pipe | Covert cross-process data transfer via SEC_RESERVE section commit propagation | [GitHub](https://github.com/y637F9QQ2x/grow-pipe) |
+| ghost-write | Section-backed file I/O exploiting the minifilter paging I/O blind spot for local file staging | [GitHub](https://github.com/y637F9QQ2x/ghost-write) |
+| grow-pipe | Cross-process data transfer via SEC_RESERVE section commit propagation | [GitHub](https://github.com/y637F9QQ2x/grow-pipe) |
 | hive-drop | Process-private application hive staging for local file transfer; the flush writes run in the kernel with the thread attached to the Registry process, via NtLoadKeyEx/NtFlushKey | [GitHub](https://github.com/y637F9QQ2x/hive-drop) |
 | hotpatch-exec | Kernel hot-patch code modification via NtManageHotPatch (ring-0 prologue rewrite, no NtProtectVirtualMemory); the patch applies only to the calling process | [GitHub](https://github.com/y637F9QQ2x/hotpatch-exec) |
 | hotpatch-section-stage | Hot-patch section metadata as data staging surface exploiting kernel hot-patch infrastructure | [GitHub](https://github.com/y637F9QQ2x/hotpatch-section-stage) |
@@ -27,7 +27,7 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | phantom-ea | NTFS Extended Attribute staging via NtCreateFile EaBuffer parameter bypassing IRP_MJ_SET_EA with optional USN journal forensic tagging | [GitHub](https://github.com/y637F9QQ2x/phantom-ea) |
 | phantom-load | Architecture-mismatch SEC_IMAGE code execution running x64 shellcode from MEM_IMAGE memory without VirtualProtect | [GitHub](https://github.com/y637F9QQ2x/phantom-load) |
 | phantom-reg | Transacted registry operations via undocumented RegistryTransaction kernel object for atomic isolated modifications invisible to non-transacted readers | [GitHub](https://github.com/y637F9QQ2x/phantom-reg) |
-| phantom-rename | Stealth file rename via undocumented NTFS information classes (FileLinkInformationEx, FileDispositionInformationEx, FileShortNameInformation) | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
+| phantom-rename | File rename via undocumented NTFS information classes (FileLinkInformationEx, FileDispositionInformationEx, FileShortNameInformation) | [GitHub](https://github.com/y637F9QQ2x/phantom-rename) |
 | ring-scatter | IoRing V4 scatter-gather file write via IORING_OP_WRITE_GATHER kernel dispatch path with opaque handle registration | [GitHub](https://github.com/y637F9QQ2x/ring-scatter) |
 | section-forge | Section-backed file copy exploiting NtExtendSection (MmExtendSection kernel path) for local file transfer without NtWriteFile | [GitHub](https://github.com/y637F9QQ2x/section-forge) |
 | shadow-stage | Cross-session shadow directory and global section-based data staging without filesystem I/O | [GitHub](https://github.com/y637F9QQ2x/shadow-stage) |
@@ -35,9 +35,9 @@ Beacon Object Files (BOFs) for authorized red-team engagements.
 | stasis-inject | Process state-change freeze plus shared-section shellcode injection with thread-context hijack; under suspend/resume logging the freeze writes a process-level ETW-TI freeze event in place of the suspend event | [GitHub](https://github.com/y637F9QQ2x/stasis-inject) |
 | thread-state-warp | Per-thread ThreadStateChange freeze with context modification for execution without SetContextThread ETW-TI | [GitHub](https://github.com/y637F9QQ2x/thread-state-warp) |
 | timer-ghost | Local shellcode execution via Timer2-to-IOCP ring-0 delivery with zero thread creation and minimal ETW-TI footprint | [GitHub](https://github.com/y637F9QQ2x/timer-ghost) |
-| txf-stash | TxF (Transactional NTFS) based covert data staging with atomic write, zero-artifact ghost mode, and isolated read via KTM transactions | [GitHub](https://github.com/y637F9QQ2x/txf-stash) |
+| txf-stash | TxF (Transactional NTFS) data staging with atomic write, zero-artifact ghost mode, and isolated read via KTM transactions | [GitHub](https://github.com/y637F9QQ2x/txf-stash) |
 | vad-swap | Atomic VAD placeholder injection for remote shellcode execution via MEM_REPLACE_PLACEHOLDER | [GitHub](https://github.com/y637F9QQ2x/vad-swap) |
-| wnf-shuttle | Covert inter-process file transfer via WNF temporary state names in kernel paged pool, with no WNF-specific and no ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/wnf-shuttle) |
+| wnf-shuttle | Inter-process file transfer via WNF temporary state names in kernel paged pool, with no WNF-specific and no ETW-TI events | [GitHub](https://github.com/y637F9QQ2x/wnf-shuttle) |
 | ws-cloak | Working set cloaking for local shellcode execution via undocumented NtSetInformationVirtualMemory info classes with standby-list evasion and dirty-state tamper detection | [GitHub](https://github.com/y637F9QQ2x/ws-cloak) |
 
 ## Sliver Armory
@@ -62,10 +62,12 @@ make all
 
 ## Usage
 
-- **COFFLoader** - `COFFLoader64.exe go <bof>.x64.o [args]`
-- **cli4bofs** - `cli4bofs exec <bof>.x64.o [args]`
-- **Cobalt Strike** - `inline-execute <bof>.x64.o [args]`
-- **Sliver** - `extensions load /path/to/extension`
+| Loader | Command |
+|--------|---------|
+| COFFLoader | `COFFLoader64.exe go <bof>.x64.o [args]` |
+| cli4bofs | `cli4bofs exec <bof>.x64.o [args]` |
+| Cobalt Strike | `inline-execute <bof>.x64.o [args]` |
+| Sliver | `extensions load /path/to/extension` |
 
 See the BOF's README for arguments and examples.
 
